@@ -1,0 +1,5 @@
+{
+  "name": "Atlas",
+  "http_port": 8080,
+  "udp_port": 8081
+}
